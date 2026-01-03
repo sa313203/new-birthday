@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #ff5f9e, #ffc371);
+    height:100vh;
+    overflow:hidden;
+}
+
+/* SCREENS */
+.screen{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hidden{
+    display:none;
+}
+
+/* BUTTON */
+button{
+    padding:12px 26px;
+    border:none;
+    border-radius:30px;
+    background:#ff2f92;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:20px;
+}
+button:hover{
+    background:#e60073;
+}
+
+/* CARD */
+.card{
+    background:white;
+    color:#333;
+    padding:25px;
+    width:330px;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+    animation:pop 0.8s ease;
+}
+
+@keyframes pop{
+    from{transform:scale(0.7);opacity:0;}
+    to{transform:scale(1);opacity:1;}
+}
+
+.name{
+    color:#ff006e;
+    margin:10px 0;
+}
+
+/* PHOTO */
+.photo{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    overflow:hidden;
+    margin:15px auto;
+    border:4px solid #ff4d6d;
+}
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ===== CAKE ===== */
+.cake-box{
+    position:relative;
+    width:220px;
+    height:160px;
+    margin:20px auto;
+}
+
+.cake-half{
+    position:absolute;
+    width:110px;
+    height:120px;
+    background:#ffb703;
+    bottom:0;
+    border-radius:0 0 20px 20px;
+    transition:transform 1s ease;
+}
+
+.cake-half.left{
+    left:0;
+}
+.cake-half.right{
+    right:0;
+}
+
+.cake-half::before{
+    content:'';
+    position:absolute;
+    top:-30px;
+    width:110px;
+    height:30px;
+    background:#fb8500;
+    border-radius:20px 20px 0 0;
+}
+
+/* CANDLE */
+.candle{
+    position:absolute;
+    top:-55px;
+    left:105px;
+    width:10px;
+    height:35px;
+    background:white;
+}
+.flame{
+    position:absolute;
+    top:-18px;
+    left:-3px;
+    width:16px;
+    height:16px;
+    background:orange;
+    border-radius:50%;
+    animation:flicker 0.5s infinite alternate;
+    transition:opacity 0.5s ease;
+}
+
+@keyframes flicker{
+    from{transform:scale(1);}
+    to{transform:scale(1.3);}
+}
+
+/* CUT EFFECT */
+.cut .left{
+    transform:translateX(-30px) rotate(-5deg);
+}
+.cut .right{
+    transform:translateX(30px) rotate(5deg);
+}
+
+/* WISH MESSAGE */
+#wish{
+    opacity:0;
+    transform:translateY(20px);
+    transition:all 1s ease;
+    margin-top:15px;
+}
+#wish.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* CONFETTI */
+.confetti{
+    position:fixed;
+    width:8px;
+    height:8px;
+    top:-10px;
+    animation:fall 3s linear forwards;
+}
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Manahil 🎉</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WELCOME SCREEN -->
+<section id="welcome" class="screen">
+    <h1>🎁 A Special Surprise</h1>
+    <p>For Someone Very Special 💖</p>
+    <button onclick="openCard()">Open Card</button>
+</section>
+
+<!-- CARD SCREEN -->
+<section id="card" class="screen hidden">
+    <div class="card">
+        <h2>Happy Birthday</h2>
+        <h1 class="name">Manahil 💖</h1>
+
+        <div class="photo">
+            <img src="ma.jpg" alt="Manahil">
+        </div>
+
+        <p>You make every moment beautiful ✨</p>
+        <button onclick="openCake()">Next 🎂</button>
+    </div>
+</section>
+
+<!-- CAKE SCREEN -->
+<section id="cake" class="screen hidden">
+    <div class="card">
+        <h2>Make a Wish 🎂</h2>
+
+        <!-- CAKE -->
+        <div class="cake-box" id="cakeBox">
+            <div class="cake-half left"></div>
+            <div class="cake-half right"></div>
+
+            <div class="candle">
+                <div class="flame" id="flame"></div>
+            </div>
+        </div>
+
+        <button onclick="cutCake()">Cut Cake</button>
+
+        <p id="wish">
+            💌 Dear Manahil,<br>
+            May your life be full of happiness, love and success.<br><br>
+            — From Someone Who Truly Cares 💖
+        </p>
+    </div>
+</section>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
